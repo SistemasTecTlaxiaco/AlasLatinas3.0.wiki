@@ -8,8 +8,9 @@ _Ilustración 3 Caso de Registro_
 
 ![image](https://github.com/SistemasTecTlaxiaco/AlasLatinas3.0/assets/125825307/92578ead-85d4-485e-ba00-5fed14023e2d)
 
-_4 Diagrama de Caso de Destinos Turistico_
+_Ilustracion 4 Diagrama de Caso de Destinos Turistico_
 
-![image](https://github.com/SistemasTecTlaxiaco/AlasLatinas3.0/assets/125825307/86ef1eab-5dd8-45c9-8049-412662067e8d)
+
+![image](https://github.com/SistemasTecTlaxiaco/AlasLatinas3.0/assets/125825307/9d7a7174-340a-454d-a987-c4e6806f9738)
 
 _Ilustración 5 Caso de Reserva de Actividades_
